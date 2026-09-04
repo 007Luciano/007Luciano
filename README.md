@@ -1,4 +1,4 @@
-# Hi, I'm Lucky Fatch 👋
+# Hi, I'm Lucky Fatch 
 
 ### Junior Software Developer | IT Support Specialist
 
