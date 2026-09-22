@@ -8,7 +8,7 @@ Currently working as an IT Support Officer Intern at the National Commission for
 
 ---
 
-## 🚀 Technical Skills
+##  Technical Skills
 
 ### Languages
 
@@ -57,9 +57,9 @@ Currently working as an IT Support Officer Intern at the National Commission for
 
 ---
 
-## 📂 Featured Projects
+##  Featured Projects
 
-### 🏠 LetsFindCasa
+###  LetsFindCasa
 
 Full-stack property rental platform that allows property owners to list rental properties and prospective tenants to search available rentals.
 
@@ -70,7 +70,7 @@ https://github.com/007Luciano/lets_find_casa
 
 ---
 
-### 💊 Drug Inventory & Anonymous Reporting System
+###  Drug Inventory & Anonymous Reporting System
 
 Inventory management and accountability system designed to reduce stock losses and improve pharmacy inventory tracking.
 
@@ -78,7 +78,7 @@ Inventory management and accountability system designed to reduce stock losses a
 
 ---
 
-### 💻 DevLucci Studio
+###  DevLucci Studio
 
 Personal digital studio and portfolio website.
 
@@ -87,7 +87,7 @@ https://007luciano.github.io/devlucci-studio/
 
 ---
 
-### 🌿 Landscaping Business Website
+###  Landscaping Business Website
 
 Responsive business website developed for a landscaping company with customer inquiry and booking functionality.
 
@@ -95,7 +95,7 @@ Responsive business website developed for a landscaping company with customer in
 
 ---
 
-## 🎓 Certifications
+##  Certifications
 
 * AI and Data Governance in Africa (AUDA-NEPAD & Research ICT Africa)
 * Back-End Software Engineering (ALX & Holberton School)
@@ -103,7 +103,7 @@ Responsive business website developed for a landscaping company with customer in
 
 ---
 
-## 📫 Contact
+##  Contact
 
 Email: [lucky.h.fatch@gmail.com](mailto:lucky.h.fatch@gmail.com)
 
